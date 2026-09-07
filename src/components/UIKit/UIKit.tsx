@@ -8,11 +8,13 @@ import { restoreState, saveState } from "../../utils/localStorage";
 import Select from "./common/Select/Select";
 import RadioButtons from "./common/RadioButtons/RadioButtons";
 import InputRange from "./common/InputRange/InputRange";
+import InputDoubleRange from "./common/InputDoubleRange/InputDoubleRange";
 
 const arr = ["a", "b", "c"];
 
 function UIKit() {
   const [value1, setValue1] = useState(0);
+  const [value2, setValue2] = useState(100);
   const [text, setText] = useState<string>("");
   const error = text ? "" : "error";
 
@@ -36,6 +38,11 @@ function UIKit() {
   };
 
   const [value, onChangeOption] = useState(arr[1]);
+
+  const onDoubleRangeChange = (value: [number, number]) => {
+    setValue1(value[0]);
+    setValue2(value[1]);
+  };
 
   return (
     <div>
@@ -112,6 +119,15 @@ function UIKit() {
             value={value1}
             onChangeRange={setValue1}
           />
+        </div>
+
+        <div className={s.rangeWrap}>
+          <span>{value1}</span>
+          <InputDoubleRange
+            rangeValues={[value1, value2]}
+            onChangeRange={onDoubleRangeChange}
+          />
+          <span>{value2}</span>
         </div>
       </div>
     </div>
