@@ -1,7 +1,7 @@
 import { useDispatch, useSelector } from "react-redux";
 import type { Dispatch } from "redux";
 import { toggleIsLoadingAC, type SetIsLoadingActionType } from "./bll/loadingReducer";
-import type { AppStateType } from "./bll/store";
+import type { AppStateType } from "../../store/store";
 import Button from "../UIKit/common/Button/Button";
 import s from "./Preloader.module.css";
 

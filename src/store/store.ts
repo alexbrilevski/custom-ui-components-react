@@ -1,4 +1,4 @@
-import { loadingReducer } from "./loadingReducer";
+import { loadingReducer } from "../components/Preloader/bll/loadingReducer";
 import { combineReducers, createStore } from "redux";
 
 const reducers = combineReducers({
