@@ -2,6 +2,7 @@ import SortableList from "../components/SortableList/SortableList";
 import Clock from "../components/Clock/Clock";
 import Preloader from "../components/Preloader/Preloader";
 import ThemeSelector from "../components/ThemeSelector/ThemeSelector";
+import { Request } from "../components/Request/Request";
 
 function BasicsPlus() {
   return (
@@ -9,7 +10,8 @@ function BasicsPlus() {
       <SortableList />
       <Clock />
       <Preloader />
-      <ThemeSelector/>
+      <ThemeSelector />
+      <Request />
     </>
   );
 }
