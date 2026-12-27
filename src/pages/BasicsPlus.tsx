@@ -4,6 +4,7 @@ import Preloader from "../components/Preloader/Preloader";
 import ThemeSelector from "../components/ThemeSelector/ThemeSelector";
 import { Request } from "../components/Request/Request";
 import Accordion from "../components/Accordion/Accordion";
+import FlashCards from "../components/FlashCards/FlashCards";
 
 const faqs = [
   {
@@ -28,9 +29,11 @@ function BasicsPlus() {
       <Preloader />
       <ThemeSelector />
       <Request />
-
       <div>
         <Accordion data={faqs} />
+      </div>
+      <div>
+        <FlashCards />
       </div>
     </>
   );
