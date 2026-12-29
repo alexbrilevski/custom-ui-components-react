@@ -5,6 +5,7 @@ import ThemeSelector from "../components/ThemeSelector/ThemeSelector";
 import { Request } from "../components/Request/Request";
 import Accordion from "../components/Accordion/Accordion";
 import FlashCards from "../components/FlashCards/FlashCards";
+import CurrencyConverter from "../components/CurrencyConverter/CurrencyConverter";
 
 const faqs = [
   {
@@ -34,6 +35,9 @@ function BasicsPlus() {
       </div>
       <div>
         <FlashCards />
+      </div>
+      <div>
+        <CurrencyConverter />
       </div>
     </>
   );
