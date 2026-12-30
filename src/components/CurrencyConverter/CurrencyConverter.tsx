@@ -10,13 +10,20 @@ export default function CurrencyConverter() {
   useEffect(
     function () {
       async function convert() {
-        setIsLoading(true);
-        const res = await fetch(
-          `https://api.frankfurter.app/latest?amount=${amount}&from=${fromCur}&to=${toCur}`
-        );
-        const data = await res.json();
-        setConverted(data.rates[toCur]);
-        setIsLoading(false);
+        try {
+          setIsLoading(true);
+          const res = await fetch(
+            `https://api.frankfurter.app/latest?amount=${amount}&from=${fromCur}&to=${toCur}`
+          );
+          const data = await res.json();
+          setConverted(data.rates[toCur]);
+        }
+        catch (error: unknown) {
+          console.log(error instanceof Error ? error.message : "Something went wrong");
+        }
+        finally {
+          setIsLoading(false);
+        }
       }
 
       if (fromCur === toCur) return setConverted(amount);
