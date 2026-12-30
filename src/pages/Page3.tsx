@@ -1,6 +1,7 @@
 import Accordion from "../components/Accordion/Accordion";
 import FlashCards from "../components/FlashCards/FlashCards";
 import CurrencyConverter from "../components/CurrencyConverter/CurrencyConverter";
+import GetGeolocation from "../components/GetGeolocation/GetGeolocation";
 
 const faqs = [
   {
@@ -28,6 +29,9 @@ function Page3() {
       </div>
       <div>
         <CurrencyConverter />
+      </div>
+      <div>
+        <GetGeolocation />
       </div>
     </>
   );
