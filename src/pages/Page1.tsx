@@ -3,7 +3,7 @@ import Messages from "../components/Messages/Messages";
 import UIKit from "../components/UIKit/UIKit";
 
 
-function Basics() {
+function Page_1() {
   return (
     <>
       <Messages />
@@ -15,4 +15,4 @@ function Basics() {
   );
 }
 
-export default Basics;
+export default Page_1;

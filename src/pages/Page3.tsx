@@ -1,8 +1,3 @@
-import SortableList from "../components/SortableList/SortableList";
-import Clock from "../components/Clock/Clock";
-import Preloader from "../components/Preloader/Preloader";
-import ThemeSelector from "../components/ThemeSelector/ThemeSelector";
-import { Request } from "../components/Request/Request";
 import Accordion from "../components/Accordion/Accordion";
 import FlashCards from "../components/FlashCards/FlashCards";
 import CurrencyConverter from "../components/CurrencyConverter/CurrencyConverter";
@@ -22,14 +17,9 @@ const faqs = [
   },
 ];
 
-function BasicsPlus() {
+function Page3() {
   return (
     <>
-      <SortableList />
-      <Clock />
-      <Preloader />
-      <ThemeSelector />
-      <Request />
       <div>
         <Accordion data={faqs} />
       </div>
@@ -43,4 +33,4 @@ function BasicsPlus() {
   );
 }
 
-export default BasicsPlus;
+export default Page3;
